@@ -1,0 +1,20 @@
+shader_type spatial;
+
+uniform vec4 disk_color : source_color = vec4(1.0, 0.35, 0.06, 1.0);
+uniform float glow_strength = 2.0;
+uniform float rotation_speed = 1.0;
+
+void fragment() {
+    float radius = length(UV - vec2(0.5));
+    float angle = atan(UV.y - 0.5, UV.x - 0.5);
+
+    float spiral = sin(angle * 5.0 + radius * 30.0);
+    float rings = sin(radius * 100.0 + TIME * rotation_speed);
+
+    float intensity = (0.5 + spiral * 0.2 + rings * 0.15);
+    float fade = smoothstep(0.5, 0.12, radius);
+
+    ALBEDO = disk_color.rgb * intensity;
+    EMISSION = disk_color.rgb * intensity * glow_strength;
+    ALPHA = fade;
+}
