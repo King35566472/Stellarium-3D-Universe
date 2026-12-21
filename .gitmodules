@@ -1,0 +1,3 @@
+[submodule "upstream/stellarium"]
+    path = upstream/stellarium
+    url = https://github.com/Stellarium/stellarium.git
