@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "objects": [
+    {
+      "id": "example-black-hole",
+      "name": "Пример чёрной дыры",
+      "type": "black_hole",
+      "ra_deg": 0.0,
+      "dec_deg": 0.0,
+      "distance_ly": null,
+      "description": "Демонстрационная запись. Не является реальным астрономическим объектом."
+    },
+    {
+      "id": "example-quasar",
+      "name": "Пример квазара",
+      "type": "quasar",
+      "ra_deg": 0.0,
+      "dec_deg": 0.0,
+      "distance_ly": null,
+      "description": "Демонстрационная запись."
+    },
+    {
+      "id": "example-blazar",
+      "name": "Пример блазара",
+      "type": "blazar",
+      "ra_deg": 0.0,
+      "dec_deg": 0.0,
+      "distance_ly": null,
+      "description": "Демонстрационная запись."
+    }
+  ]
+}
