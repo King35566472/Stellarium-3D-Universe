@@ -1,0 +1,41 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Stellarium Compact Objects",
+  "type": "object",
+  "required": ["version", "objects"],
+  "properties": {
+    "version": {
+      "type": "integer"
+    },
+    "objects": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "name", "type", "ra_deg", "dec_deg"],
+        "properties": {
+          "id": {"type": "string"},
+          "name": {"type": "string"},
+          "type": {
+            "enum": ["black_hole", "quasar", "blazar"]
+          },
+          "ra_deg": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 360
+          },
+          "dec_deg": {
+            "type": "number",
+            "minimum": -90,
+            "maximum": 90
+          },
+          "distance_ly": {
+            "type": ["number", "null"]
+          },
+          "description": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  }
+}
