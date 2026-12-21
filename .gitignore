@@ -1,0 +1,22 @@
+# Build files
+build/
+bin/
+obj/
+.gradle/
+.cxx/
+
+# Android
+local.properties
+*.apk
+*.aab
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Temporary files
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
